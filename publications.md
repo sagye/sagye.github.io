@@ -7,63 +7,12 @@ permalink: /publications.html
 Publications are shown here in reversed chronological order. A list of publications sorted per topic can be found [here]({{ '/research.html' | relative_url }}).
 
 <div class="pub-nav">
-  <a href="#preprints">Preprints</a> | 
   <a href="#peer-reviewed-articles">Peer-reviewed articles</a> | 
+  <a href="#preprints">Preprints</a> | 
   <a href="#refereed-proceedings">Refereed proceedings</a>|
   <a href="#theses">Theses</a>
 </div>
 
-
-
-
-## Preprints {#preprints}
-
-<ul>
-
-{% include publication-entry.html
-   title="Numerical comparison of energy- versus circulation-preserving stochastic vortex dynamics"
-   authors="<u>S. Ephrati</u> and D.D. Holm (2026)"
-   doi="https://arxiv.org/abs/2606.24275"
-   pdf="assets/publications/EphratiHolm2026.pdf"
-%}
-
-{% include publication-entry.html
-   title="Minimum-enstrophy solutions in topographic quasi-geostrophic flow on the rotating sphere"
-   authors="<u>S. Ephrati</u> and E. Jansson (2026)"
-   doi="https://arxiv.org/abs/2604.25600"
-   pdf="assets/publications/EphratiJansson2026.pdf"
-%}
-
-{% include publication-entry.html
-   title="Trajectory learning for ensemble forecasts via the continuous ranked probability score: a Lorenz'96 case study"
-   authors="<u>S. Ephrati</u> and J. Woodfield (2025)"
-   doi="https://arxiv.org/abs/2508.21664"
-   pdf="assets/publications/EphratiWoodfield2025.pdf"
-%}
-
-{% include publication-entry.html
-   title="Critical latitude in global quasi-geostrophic flow on a rotating sphere"
-   authors="A.D. Franken, E. Luesink, <u>S. Ephrati</u> and B.J. Geurts (2025)"
-   doi="https://arxiv.org/abs/2409.05432"
-   pdf="assets/publications/FrankenLuesinkEphratiGeurts2024.pdf"
-%}
-
-{% include publication-entry.html
-   title="An exponential map free implicit midpoint method for stochastic Lie-Poisson systems"
-   authors="<u>S. Ephrati</u> , E. Jansson, A. Lang and E. Luesink  (2024)"
-   doi="https://arxiv.org/abs/2408.16701"
-   pdf="assets/publications/EphratiJanssonLangLuesink2025.pdf"
-%}
-
-{% include publication-entry.html
-   title="Geometric derivation and structure-preserving simulation of quasi-geostrophy on the sphere"
-   authors="E. Luesink, A.D. Franken, <u>S. Ephrati</u> and B.J. Geurts  (2024)"
-   doi="https://arxiv.org/abs/2402.13707"
-   pdf="assets/publications/LuesinkFrankenEphratiGeurts2024.pdf"
-%}
-</ul>
-
-  
   
   
   
@@ -196,6 +145,56 @@ Publications are shown here in reversed chronological order. A list of publicati
 %}
 
 </ul>
+
+
+
+## Preprints {#preprints}
+
+<ul>
+
+{% include publication-entry.html
+   title="Numerical comparison of energy- versus circulation-preserving stochastic vortex dynamics"
+   authors="<u>S. Ephrati</u> and D.D. Holm (2026)"
+   doi="https://arxiv.org/abs/2606.24275"
+   pdf="assets/publications/EphratiHolm2026.pdf"
+%}
+
+{% include publication-entry.html
+   title="Minimum-enstrophy solutions in topographic quasi-geostrophic flow on the rotating sphere"
+   authors="<u>S. Ephrati</u> and E. Jansson (2026)"
+   doi="https://arxiv.org/abs/2604.25600"
+   pdf="assets/publications/EphratiJansson2026.pdf"
+%}
+
+{% include publication-entry.html
+   title="Trajectory learning for ensemble forecasts via the continuous ranked probability score: a Lorenz'96 case study"
+   authors="<u>S. Ephrati</u> and J. Woodfield (2025)"
+   doi="https://arxiv.org/abs/2508.21664"
+   pdf="assets/publications/EphratiWoodfield2025.pdf"
+%}
+
+{% include publication-entry.html
+   title="Critical latitude in global quasi-geostrophic flow on a rotating sphere"
+   authors="A.D. Franken, E. Luesink, <u>S. Ephrati</u> and B.J. Geurts (2025)"
+   doi="https://arxiv.org/abs/2409.05432"
+   pdf="assets/publications/FrankenLuesinkEphratiGeurts2024.pdf"
+%}
+
+{% include publication-entry.html
+   title="An exponential map free implicit midpoint method for stochastic Lie-Poisson systems"
+   authors="<u>S. Ephrati</u> , E. Jansson, A. Lang and E. Luesink  (2024)"
+   doi="https://arxiv.org/abs/2408.16701"
+   pdf="assets/publications/EphratiJanssonLangLuesink2025.pdf"
+%}
+
+{% include publication-entry.html
+   title="Geometric derivation and structure-preserving simulation of quasi-geostrophy on the sphere"
+   authors="E. Luesink, A.D. Franken, <u>S. Ephrati</u> and B.J. Geurts  (2024)"
+   doi="https://arxiv.org/abs/2402.13707"
+   pdf="assets/publications/LuesinkFrankenEphratiGeurts2024.pdf"
+%}
+</ul>
+
   
   
   
@@ -213,6 +212,7 @@ Publications are shown here in reversed chronological order. A list of publicati
    authors="P. Cifani, <u>S. Ephrati</u>, M. Viviani (2023)"
    venue="Stochastic Transport in Upper Ocean Dynamics II (STUOD 2022)"
    doi="https://doi.org/10.1007/978-3-031-40094-0_2"
+   pdf=“assets/publications/CifaniEphratiViviani2023.pdf"
 %}
 
 </ul>
