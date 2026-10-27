@@ -212,7 +212,7 @@ Publications are shown here in reversed chronological order. A list of publicati
    authors="P. Cifani, <u>S. Ephrati</u>, M. Viviani (2023)"
    venue="Stochastic Transport in Upper Ocean Dynamics II (STUOD 2022)"
    doi="https://doi.org/10.1007/978-3-031-40094-0_2"
-   pdf=“assets/publications/CifaniEphratiViviani2023.pdf"
+   pdf="assets/publications/CifaniEphratiViviani2023.pdf"
 %}
 
 </ul>
