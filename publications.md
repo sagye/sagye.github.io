@@ -21,6 +21,15 @@ Publications are shown here in reversed chronological order. A list of publicati
 ### 2026
 <ul>
 {% include publication-entry.html
+   title="Numerical comparison of energy- versus circulation-preserving stochastic vortex dynamics"
+   authors="<u>S. Ephrati</u> and D.D. Holm (2026)"
+   doi="https://arxiv.org/abs/2606.24275"
+   venue="Phys. Fluids"
+   pdf="assets/publications/EphratiHolm2026.pdf"
+%}
+
+
+{% include publication-entry.html
    title="Convergence of Zeitlin truncation for multilayer critical latitude predictions of quasi-geostrophic flow on an earth-like planet"
    authors="A.D. Franken, <u>S. Ephrati</u>, E. Luesink and B.J. Geurts (2026)"
    doi="https://doi.org/10.3934/jcd.2026005"
@@ -151,13 +160,6 @@ Publications are shown here in reversed chronological order. A list of publicati
 ## Preprints {#preprints}
 
 <ul>
-
-{% include publication-entry.html
-   title="Numerical comparison of energy- versus circulation-preserving stochastic vortex dynamics"
-   authors="<u>S. Ephrati</u> and D.D. Holm (2026)"
-   doi="https://arxiv.org/abs/2606.24275"
-   pdf="assets/publications/EphratiHolm2026.pdf"
-%}
 
 {% include publication-entry.html
    title="Minimum-enstrophy solutions in topographic quasi-geostrophic flow on the rotating sphere"
