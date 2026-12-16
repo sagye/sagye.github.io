@@ -23,7 +23,7 @@ Publications are shown here in reversed chronological order. A list of publicati
 {% include publication-entry.html
    title="Numerical comparison of energy- versus circulation-preserving stochastic vortex dynamics"
    authors="<u>S. Ephrati</u> and D.D. Holm (2026)"
-   doi="https://arxiv.org/abs/2606.24275"
+   doi="https://doi.org/10.1063/5.0360575"
    venue="Phys. Fluids"
    pdf="assets/publications/EphratiHolm2026.pdf"
 %}
